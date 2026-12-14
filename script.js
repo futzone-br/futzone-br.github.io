@@ -19,14 +19,18 @@ vitrines.forEach(vitrine => {
 function criarCard(produto){
     return `
     <div class="produto">
-        <img src="${produto.imagem}" alt="${produto.nome}">
+        ${htmlFotos(produto)}
         <h4>${produto.nome}</h4>
-        <p>R$ ${produto.preco.toFixed(2).replace(".",",")}</p>
         ${
-            produto.estoque !== false
-            ? `<button onclick="comprar('${produto.nome}', ${produto.preco})">Comprar</button>`
-            : `<button class="esgotado" disabled>Esgotado</button>`
+            produto.precoOriginal
+            ? `<div class="preco-wrapper">
+                <span class="selo-desconto">-${porcentagemDesconto(produto)}% OFF</span>
+                <span class="preco-original">R$ ${produto.precoOriginal.toFixed(2).replace(".",",")}</span>
+                <span class="preco-desconto">R$ ${produto.preco.toFixed(2).replace(".",",")}</span>
+               </div>`
+            : `<p>R$ ${produto.preco.toFixed(2).replace(".",",")}</p>`
         }
+        ${htmlCompra(produto)}
     </div>
     `;
 }
@@ -40,10 +44,23 @@ if(listaLancamentos && listaMaisVendidos){
     fetch(`${API_URL}/api/produtos`)
         .then(res => res.json())
         .then(produtos => {
-            produtos.slice(0,6).forEach(produto => {
+            registrarProdutos(produtos);
+            // Lançamentos: camisas marcadas com "lancamento": 1, 2, 3... (nessa ordem)
+            let lancamentos = produtos
+                .filter(p => p.lancamento)
+                .sort((a, b) => a.lancamento - b.lancamento);
+            if (!lancamentos.length) lancamentos = produtos.slice(0,6);
+
+            disponiveisPrimeiro(lancamentos).forEach(produto => {
                 listaLancamentos.innerHTML += criarCard(produto);
             });
-            produtos.slice(6,12).forEach(produto => {
+            // Mais Vendidos: camisas marcadas com "maisVendido": 1, 2, 3... (nessa ordem)
+            let maisVendidos = produtos
+                .filter(p => p.maisVendido)
+                .sort((a, b) => a.maisVendido - b.maisVendido);
+            if (!maisVendidos.length) maisVendidos = produtos.slice(6,12);
+
+            disponiveisPrimeiro(maisVendidos).forEach(produto => {
                 listaMaisVendidos.innerHTML += criarCard(produto);
             });
         });

@@ -1,19 +1,37 @@
 [
   {
-    "nome": "Camisa Flamengo 26/27 - Jogador",
-    "preco": 180,
+    "nome": "Camisa Flamengo 25/26 - Jogador",
+    "preco": 150,
     "categoria": "Nacional",
     "imagem": "imagens/flamengo26_jogador.jpg",
     "id": 1,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 1,
+      "XGG": 0
+    },
+    "precoOriginal": 180
   },
   {
-    "nome": "Camisa Flamengo 25/26 - Torcedor",
-    "preco": 140,
+    "nome": "Camisa Flamengo 26/27 - Torcedor",
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/flamengo26_torcedor.webp",
     "id": 2,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140,
+    "lancamento": 5,
+    "maisVendido": 1
   },
   {
     "nome": "Camisa Corinthians 25/26 - Torcedor",
@@ -22,15 +40,32 @@
     "categoria": "Nacional",
     "imagem": "imagens/corinthias.jpg",
     "id": 3,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Palmeiras 26/27 - Torcedor",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/palmeiras26.jpg",
     "id": 4,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "lancamento": 6,
+    "maisVendido": 2,
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa São Paulo 25/26 - Jogador",
@@ -38,15 +73,30 @@
     "categoria": "Nacional",
     "imagem": "imagens/sp25.webp",
     "estoque": false,
-    "id": 5
+    "id": 5,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Vasco da Gama 25/26 - Torcedor",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/vasco26.jpg",
     "id": 6,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Bahia 25/26 - Torcedor",
@@ -54,7 +104,14 @@
     "categoria": "Nacional",
     "imagem": "imagens/bahia.jpg",
     "id": 7,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Atlético Mineiro 25/26 - Torcedor",
@@ -62,7 +119,14 @@
     "categoria": "Nacional",
     "imagem": "imagens/atleticominerio25.webp",
     "estoque": false,
-    "id": 8
+    "id": 8,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Grêmio 25/26 - Torcedor",
@@ -70,7 +134,14 @@
     "categoria": "Nacional",
     "imagem": "imagens/gremio25.webp",
     "estoque": false,
-    "id": 9
+    "id": 9,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Internacional 25/26 - Torcedor",
@@ -78,7 +149,14 @@
     "categoria": "Nacional",
     "imagem": "imagens/internacional25.webp",
     "estoque": false,
-    "id": 10
+    "id": 10,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Real Madrid 25/26 - Torcedor",
@@ -87,7 +165,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/real.jpg",
     "id": 11,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Barcelona 25/26 - Torcedor",
@@ -95,7 +180,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/barcelona.jpg",
     "id": 12,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Manchester City 25/26 - Torcedor",
@@ -103,7 +195,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/mancity25.webp",
     "estoque": false,
-    "id": 13
+    "id": 13,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Manchester United 25/26 - Torcedor",
@@ -111,7 +210,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/manunited25.webp",
     "estoque": false,
-    "id": 14
+    "id": 14,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Liverpool 25/26 - Torcedor",
@@ -119,7 +225,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/liverpool25.webp",
     "estoque": false,
-    "id": 15
+    "id": 15,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Ajax 25/26 - Torcedor",
@@ -127,7 +240,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/ajax.jpg",
     "id": 16,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Arsenal 25/26 - Torcedor",
@@ -135,7 +255,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/arsenal26.webp",
     "estoque": false,
-    "id": 17
+    "id": 17,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Bayern de Munique 25/26 - Torcedor",
@@ -143,7 +270,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/bayern26.webp",
     "estoque": false,
-    "id": 18
+    "id": 18,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Borussia Dortmund 25/26 - Torcedor",
@@ -151,7 +285,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/bvb26.webp",
     "estoque": false,
-    "id": 19
+    "id": 19,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa PSG Retrô - Edição Neymar Jr.",
@@ -159,7 +300,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/psg18.webp",
     "estoque": false,
-    "id": 20
+    "id": 20,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Juventus 25/26 - Torcedor",
@@ -167,7 +315,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/jv26.webp",
     "estoque": false,
-    "id": 21
+    "id": 21,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Milan 25/26 - Torcedor",
@@ -175,7 +330,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/milan26.webp",
     "estoque": false,
-    "id": 22
+    "id": 22,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Inter de Milão 25/26 - Torcedor",
@@ -183,7 +345,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/milao26.webp",
     "estoque": false,
-    "id": 23
+    "id": 23,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção Brasileira 1998 - Retrô",
@@ -191,15 +360,30 @@
     "categoria": "Seleção",
     "imagem": "imagens/Brasil98.jpg",
     "id": 24,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção Brasileira 25/26 - Torcedor",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Seleção",
     "imagem": "imagens/brasil.jpg",
     "id": 25,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Seleção Argentina 25/26 - Torcedor",
@@ -207,7 +391,14 @@
     "categoria": "Seleção",
     "imagem": "imagens/argentina26.webp",
     "estoque": false,
-    "id": 26
+    "id": 26,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção Portugal 25/26 - Torcedor",
@@ -215,7 +406,14 @@
     "categoria": "Seleção",
     "imagem": "imagens/portugal26.webp",
     "estoque": false,
-    "id": 27
+    "id": 27,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção Alemanha 25/26 - Torcedor",
@@ -223,7 +421,14 @@
     "categoria": "Seleção",
     "imagem": "imagens/alemanha26.webp",
     "estoque": false,
-    "id": 28
+    "id": 28,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção Espanha 25/26 - Jogador",
@@ -231,23 +436,34 @@
     "categoria": "Seleção",
     "imagem": "imagens/espanha26.webp",
     "estoque": false,
-    "id": 29
+    "id": 29,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Camisa Seleção França 25/26 - Torcedor",
-    "preco": 140,
+    "preco": 85,
     "categoria": "Seleção",
-    "imagem": "imagens/fran#UOOe7a2.jpg",
-    "estoque": false,
-    "id": 30
-  },
-  {
-    "nome": "Camisa Bahia II 25/26 - Torcedor",
-    "preco": 140,
-    "categoria": "Nacional",
-    "imagem": "imagens/ba26.webp",
-    "id": 31,
-    "estoque": true
+    "imagem": "imagens/franca26.jpg",
+    "estoque": true,
+    "id": 30,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "imagens": [
+      "imagens/franca26.jpg",
+      "imagens/franca26_escudo.jpg"
+    ],
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa São Paulo 25/26 - Torcedor",
@@ -255,47 +471,94 @@
     "categoria": "Nacional",
     "imagem": "imagens/sp26.webp",
     "id": 32,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
-    "nome": "Camisa Bahia II Branca 25/26 - Torcedor",
-    "preco": 140,
+    "nome": "Camisa Bahia II Branca 26/27 - Torcedor",
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/bahia2branca.jpeg",
     "id": 33,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 1,
+      "GG": 1,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Bahia II 26/27",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/bahia27fora.jpeg",
     "id": 34,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Flamengo 26/27 Fora",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/flamengo27fora.jpeg",
     "id": 35,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 1,
+      "GG": 1,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa São Paulo 25/26 Third",
-    "preco": 140,
+    "preco": 120,
     "categoria": "Nacional",
     "imagem": "imagens/sp26third.jpeg",
     "id": 36,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Corinthians 26/27 Fora",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Nacional",
     "imagem": "imagens/corinthias3.jpeg",
     "id": 37,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Barcelona Retrô 2015 Messi 10",
@@ -303,7 +566,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/Messi2015.jpeg",
     "id": 38,
-    "estoque": true
+    "estoque": false,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Barcelona Retrô 2015 Neymar Jr 11",
@@ -311,7 +581,14 @@
     "categoria": "Internacional",
     "imagem": "imagens/ney2015.jpeg",
     "id": 39,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
     "nome": "Man United Retrô 2008 Ronaldo 7/ Patch Champions",
@@ -319,14 +596,140 @@
     "categoria": "Internacional",
     "imagem": "imagens/manronaldo08.jpeg",
     "id": 40,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    }
   },
   {
-    "nome": "Camisa Flamengo II Branca 25/26 - Torcedor",
+    "nome": "Camisa Seleção Espanha 26/27 - Jogador",
+    "preco": 180,
+    "categoria": "Seleção",
+    "imagem": "imagens/espanha26_jogador.jpg",
+    "imagens": [
+      "imagens/espanha26_jogador.jpg",
+      "imagens/espanha26_jogador_costas.jpg"
+    ],
+    "id": 41,
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "maisVendido": 5
+  },
+  {
+    "nome": "Camisa Bayern de Munique II 26/27",
     "preco": 140,
-    "categoria": "Nacional",
-    "imagem": "imagens/flamengo2.jpeg",
+    "categoria": "Internacional",
+    "imagem": "imagens/bayern2627_II.webp",
+    "imagens": [
+      "imagens/bayern2627_II.webp",
+      "imagens/bayern2627_II_costas.webp"
+    ],
     "id": 42,
-    "estoque": true
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "lancamento": 2
+  },
+  {
+    "nome": "Camisa Barcelona III 26/27 - Edição Kobe Bryant",
+    "preco": 125,
+    "precoOriginal": 140,
+    "categoria": "Internacional",
+    "imagem": "imagens/barcelona2627_kobe.webp",
+    "imagens": [
+      "imagens/barcelona2627_kobe.webp",
+      "imagens/barcelona2627_kobe_costas.webp",
+      "imagens/barcelona2627_kobe_escudo.jpg"
+    ],
+    "id": 43,
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    },
+    "lancamento": 3
+  },
+  {
+    "nome": "Camisa Barcelona I 26/27",
+    "preco": 140,
+    "categoria": "Internacional",
+    "imagem": "imagens/barcelona2627_I.webp",
+    "imagens": [
+      "imagens/barcelona2627_I.webp",
+      "imagens/barcelona2627_I_costas.jpg",
+      "imagens/barcelona2627_I_escudo.jpg"
+    ],
+    "id": 44,
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 1,
+      "G": 0,
+      "GG": 0,
+      "XGG": 0
+    },
+    "maisVendido": 4
+  },
+  {
+    "nome": "Camisa Real Madrid II 26/27 - Jogador",
+    "preco": 180,
+    "categoria": "Internacional",
+    "imagem": "imagens/realmadrid2627_II_jogador.webp",
+    "imagens": [
+      "imagens/realmadrid2627_II_jogador.webp",
+      "imagens/realmadrid2627_II_jogador_costas.webp",
+      "imagens/realmadrid2627_II_jogador_escudo.jpg"
+    ],
+    "id": 45,
+    "estoque": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 2,
+      "GG": 0,
+      "XGG": 0
+    },
+    "lancamento": 4,
+    "maisVendido": 3
+  },
+  {
+    "nome": "Camisa Inter Miami II 26/27 - Jogador Personalizada Messi 10",
+    "preco": 220,
+    "categoria": "Internacional",
+    "imagem": "imagens/intermiami2627_II_messi.webp",
+    "imagens": [
+      "imagens/intermiami2627_II_messi.webp",
+      "imagens/intermiami2627_II_messi_costas.jpg",
+      "imagens/intermiami2627_II_messi_escudo.jpg"
+    ],
+    "id": 46,
+    "estoque": true,
+    "personalizada": true,
+    "tamanhos": {
+      "P": 0,
+      "M": 0,
+      "G": 1,
+      "GG": 0,
+      "XGG": 0
+    },
+    "lancamento": 1
   }
 ]

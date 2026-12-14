@@ -1347,3 +1347,415 @@ html, body {
         text-align: center;
     }
 }
+/* ==========================================
+        TAMANHOS, ESTOQUE E GUIA DE TAMANHOS
+========================================== */
+
+.tamanhos{
+    margin: 0 0 12px;
+    text-align: left;
+}
+
+.tamanhos-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.tamanhos-topo a{
+    color: #b8941f;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: underline;
+    white-space: nowrap;
+}
+
+.tamanhos-opcoes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.produto .tamanhos-opcoes button.tam{
+    width: auto;
+    min-width: 40px;
+    flex: 1 0 40px;
+    padding: 7px 4px;
+    border: 1.5px solid #222;
+    border-radius: 6px;
+    background: white;
+    color: #222;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.produto .tamanhos-opcoes button.tam:hover{
+    background: #f3ecd3;
+    color: black;
+}
+
+.produto .tamanhos-opcoes button.tam.ativo{
+    background: black;
+    border-color: black;
+    color: #d4af37;
+}
+
+.produto .tamanhos-opcoes button.tam:disabled{
+    border-color: #ccc;
+    background: #f4f4f4;
+    color: #aaa;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+.aviso-estoque{
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #2e7d32;
+    font-weight: 600;
+}
+
+.aviso-estoque.pouco{
+    color: #d97706;
+}
+
+.aviso-estoque.erro{
+    color: #d60000;
+}
+
+/* Modal do guia */
+
+#modal-guia{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.75);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 15px;
+}
+
+#modal-guia .caixa-guia{
+    position: relative;
+    background: #111;
+    color: white;
+    border: 1px solid #d4af37;
+    border-radius: 10px;
+    padding: 24px 20px 20px;
+    width: 100%;
+    max-width: 520px;
+    max-height: 90vh;
+    overflow-y: auto;
+}
+
+#modal-guia h3{
+    color: #f7d046;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+#modal-guia .guia-produto{
+    font-size: 14px;
+    color: #ddd;
+}
+
+#modal-guia .guia-tipo{
+    font-size: 13px;
+    color: #d4af37;
+    margin: 4px 0 14px;
+}
+
+#modal-guia .fechar-guia{
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    background: none;
+    border: none;
+    color: #aaa;
+    font-size: 28px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+#modal-guia .tabela-guia{
+    overflow-x: auto;
+}
+
+#modal-guia table{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: center;
+}
+
+#modal-guia th{
+    background: #d4af37;
+    color: black;
+    padding: 8px 6px;
+}
+
+#modal-guia td{
+    padding: 8px 6px;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+#modal-guia tr.sem-estoque td{
+    color: #777;
+}
+
+#modal-guia .guia-dica{
+    font-size: 13px;
+    color: #bbb;
+    line-height: 1.5;
+    margin-top: 14px;
+}
+
+@media (max-width: 480px){
+
+    .tamanhos-topo{
+        flex-direction: column;
+        gap: 2px;
+    }
+
+    .produto .tamanhos-opcoes{
+        gap: 4px;
+    }
+
+    .produto .tamanhos-opcoes button.tam{
+        min-width: 30px;
+        flex-basis: 30px;
+        padding: 5px 2px;
+        font-size: 11px;
+    }
+
+    .aviso-estoque{
+        font-size: 11px;
+    }
+
+    #modal-guia table{
+        font-size: 12px;
+    }
+}
+
+#modal-guia td.disp{
+    color: #5cd65c;
+    font-weight: bold;
+}
+
+/* ==========================================
+        VÁRIAS FOTOS POR CAMISA
+========================================== */
+
+.galeria{
+    position: relative;
+}
+
+.produto .galeria .gal-seta{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    background: rgba(0,0,0,.55);
+    color: #d4af37;
+    font-size: 14px;
+    line-height: 32px;
+    z-index: 5;
+    opacity: .85;
+}
+
+.produto .galeria .gal-seta:hover{
+    background: black;
+    color: #d4af37;
+    opacity: 1;
+}
+
+.produto .galeria .gal-ant{ left: 4px; }
+.produto .galeria .gal-prox{ right: 4px; }
+
+.gal-pontos{
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.gal-pontos span{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #ccc;
+    cursor: pointer;
+}
+
+.gal-pontos span.ativo{
+    background: #d4af37;
+}
+
+@media (max-width: 480px){
+    .produto .galeria .gal-seta{
+        width: 24px;
+        height: 24px;
+        line-height: 24px;
+        font-size: 11px;
+    }
+    .gal-pontos span{
+        width: 6px;
+        height: 6px;
+    }
+}
+
+/* Preço promocional nos carrosséis da Home (mesmo tamanho do preço normal) */
+.lista-produtos .preco-wrapper{
+    margin: 14px 0;
+}
+
+.lista-produtos .preco-original{
+    font-size: 15px;
+}
+
+.lista-produtos .preco-desconto{
+    font-size: 25px;
+}
+
+/* ==========================================
+     AVISO: NÃO ACHOU? CHAMA NO WHATSAPP
+========================================== */
+
+.aviso-whatsapp{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    background: #111;
+    border: 1px solid #d4af37;
+    border-radius: 12px;
+    padding: 14px 18px;
+    margin: 0 0 25px;
+    color: white;
+}
+
+section.aviso-whatsapp, body > .aviso-whatsapp{
+    margin: 30px 80px 0;
+}
+
+.aviso-wpp-icone{
+    width: 34px;
+    height: 34px;
+    flex-shrink: 0;
+}
+
+.aviso-whatsapp p{
+    flex: 1;
+    font-size: 15px;
+    line-height: 1.4;
+    margin: 0;
+    color: #ddd;
+}
+
+.aviso-whatsapp p strong{
+    display: block;
+    color: #f7d046;
+    font-size: 16px;
+}
+
+.aviso-whatsapp a{
+    background: #25d366;
+    color: #fff;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 8px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.aviso-whatsapp a:hover{
+    background: #1ebe57;
+}
+
+#modal-guia .guia-wpp{
+    display: block;
+    margin-top: 14px;
+    text-align: center;
+    background: #25d366;
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+@media (max-width: 768px){
+    .aviso-whatsapp{
+        flex-wrap: wrap;
+    }
+    body > .aviso-whatsapp{
+        margin: 20px 15px 0;
+    }
+    .aviso-whatsapp a{
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Selo de porcentagem de desconto (acima do preço) */
+.selo-desconto{
+    display: inline-block;
+    background: #d60000;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: .3px;
+    padding: 2px 7px;
+    border-radius: 4px;
+    margin-bottom: 2px;
+}
+
+@media (max-width: 480px){
+    .selo-desconto{
+        font-size: 10px;
+        padding: 1px 5px;
+    }
+}
+
+#modal-guia th small{
+    display: block;
+    font-size: 10px;
+    font-weight: normal;
+}
+
+#modal-guia td.consulta{
+    color: #d4af37;
+    font-size: 12px;
+}
+
+#modal-guia td strong{
+    white-space: nowrap;
+}
+
+#modal-guia .caixa-guia{
+    max-width: 600px;
+}
+
+@media (max-width: 480px){
+    #modal-guia .caixa-guia{
+        padding: 20px 10px 16px;
+    }
+    #modal-guia th, #modal-guia td{
+        padding: 7px 2px;
+        font-size: 11px;
+    }
+    #modal-guia th small{
+        font-size: 9px;
+    }
+    #modal-guia td.consulta{
+        font-size: 10px;
+    }
+}

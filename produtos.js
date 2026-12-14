@@ -12,27 +12,27 @@ let produtos = [];
 function mostrarProdutos(lista){
     catalogo.innerHTML = "";
 
+    // Disponíveis primeiro, esgotadas no fim (mantendo a ordem escolhida)
+    lista = disponiveisPrimeiro(lista);
+
     lista.forEach(produto => {
         catalogo.innerHTML += `
             <div class="produto">
                 <div class="imagem">
-                    ${produto.estoque === false ? `<span class="selo-esgotado">ESGOTADO</span>` : ""}
-                    <img src="${produto.imagem}" alt="${produto.nome}">
+                    ${produtoEsgotado(produto) ? `<span class="selo-esgotado">ESGOTADO</span>` : ""}
+                    ${htmlFotos(produto)}
                 </div>
                 <h4>${produto.nome}</h4>
                 ${
                     produto.precoOriginal
                     ? `<div class="preco-wrapper">
+                        <span class="selo-desconto">-${porcentagemDesconto(produto)}% OFF</span>
                         <span class="preco-original">R$ ${produto.precoOriginal.toFixed(2).replace(".",",")}</span>
                         <span class="preco-desconto">R$ ${produto.preco.toFixed(2).replace(".",",")}</span>
                        </div>`
                     : `<p class="preco-normal">R$ ${produto.preco.toFixed(2).replace(".",",")}</p>`
                 }
-                ${
-                    produto.estoque !== false
-                    ? `<button onclick="comprar('${produto.nome}', ${produto.preco})">Comprar</button>`
-                    : `<button class="esgotado" disabled>Esgotado</button>`
-                }
+                ${htmlCompra(produto)}
             </div>
         `;
     });
@@ -94,6 +94,7 @@ fetch(`${API_URL}/api/produtos`)
     .then(res => res.json())
     .then(dados => {
         produtos = dados;
+        registrarProdutos(produtos);
         mostrarProdutos(produtos);
     })
     .catch(erro => {

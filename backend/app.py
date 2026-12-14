@@ -66,6 +66,26 @@ def carregar_produtos():
         return json.load(f)
 
 
+TAMANHOS_VALIDOS = ["P", "M", "G", "GG", "XGG"]
+
+
+def normalizar_tamanhos(tamanhos):
+    """Recebe {"P": 3, "M": 0, ...} e devolve só tamanhos válidos com quantidades >= 0."""
+    if not isinstance(tamanhos, dict):
+        return None
+    return {t: max(0, int(tamanhos.get(t, 0) or 0)) for t in TAMANHOS_VALIDOS}
+
+
+def tem_estoque(produto):
+    """Produto disponível = marcado com estoque e com ao menos 1 peça em algum tamanho."""
+    if produto.get("estoque") is False:
+        return False
+    tamanhos = produto.get("tamanhos")
+    if isinstance(tamanhos, dict):
+        return sum(tamanhos.values()) > 0
+    return True
+
+
 def salvar_produtos(produtos):
     with open(PRODUTOS_JSON, "w", encoding="utf-8") as f:
         json.dump(produtos, f, ensure_ascii=False, indent=2)
@@ -95,7 +115,7 @@ def listar_produtos():
 
     if estoque is not None:
         quer_em_estoque = estoque.lower() in ("true", "1", "sim")
-        produtos = [p for p in produtos if p.get("estoque", True) == quer_em_estoque]
+        produtos = [p for p in produtos if tem_estoque(p) == quer_em_estoque]
 
     if preco_min is not None:
         produtos = [p for p in produtos if p["preco"] >= preco_min]
@@ -149,6 +169,14 @@ def criar_produto():
         "estoque": dados.get("estoque", True),
     }
 
+    if isinstance(dados.get("imagens"), list) and dados["imagens"]:
+        novo_produto["imagens"] = dados["imagens"]
+
+    tamanhos = normalizar_tamanhos(dados.get("tamanhos"))
+    if tamanhos is not None:
+        novo_produto["tamanhos"] = tamanhos
+        novo_produto["estoque"] = tem_estoque(novo_produto)
+
     produtos.append(novo_produto)
     salvar_produtos(produtos)
 
@@ -165,9 +193,15 @@ def atualizar_produto(produto_id):
     if produto is None:
         return jsonify({"erro": "Produto não encontrado"}), 404
 
-    for campo in ["nome", "preco", "categoria", "imagem", "estoque"]:
+    for campo in ["nome", "preco", "precoOriginal", "categoria", "imagem", "imagens", "estoque", "personalizada", "lancamento", "maisVendido"]:
         if campo in dados:
             produto[campo] = dados[campo]
+
+    # Atualiza o estoque por tamanho, ex.: {"tamanhos": {"M": 4, "G": 0}}
+    if "tamanhos" in dados:
+        atuais = produto.get("tamanhos") or {}
+        produto["tamanhos"] = normalizar_tamanhos({**atuais, **(dados["tamanhos"] or {})})
+        produto["estoque"] = sum(produto["tamanhos"].values()) > 0
 
     salvar_produtos(produtos)
     return jsonify(produto)
