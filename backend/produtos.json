@@ -176,7 +176,7 @@
   },
   {
     "nome": "Camisa Barcelona 25/26 - Torcedor",
-    "preco": 140,
+    "preco": 99,
     "categoria": "Internacional",
     "imagem": "imagens/barcelona.jpg",
     "id": 12,
@@ -187,7 +187,8 @@
       "G": 1,
       "GG": 0,
       "XGG": 0
-    }
+    },
+    "precoOriginal": 140
   },
   {
     "nome": "Camisa Manchester City 25/26 - Torcedor",
@@ -592,7 +593,7 @@
   },
   {
     "nome": "Man United Retrô 2008 Ronaldo 7/ Patch Champions",
-    "preco": 240,
+    "preco": 210,
     "categoria": "Internacional",
     "imagem": "imagens/manronaldo08.jpeg",
     "id": 40,
@@ -603,7 +604,8 @@
       "G": 1,
       "GG": 0,
       "XGG": 0
-    }
+    },
+    "precoOriginal": 240
   },
   {
     "nome": "Camisa Seleção Espanha 26/27 - Jogador",
