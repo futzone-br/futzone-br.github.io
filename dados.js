@@ -88,7 +88,7 @@ const NUMERO_WHATSAPP = "557398625840";
 
 // Valor cobrado pela personalização (nome + número).
 // Deixe null para aparecer "valor a combinar no WhatsApp".
-const PRECO_PERSONALIZACAO = null;
+const PRECO_PERSONALIZACAO = 40;
 
 function comprar(nomeCamisa, preco, tamanho, opcoes = {}){
 
