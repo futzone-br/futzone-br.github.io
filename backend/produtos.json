@@ -578,7 +578,7 @@
   },
   {
     "nome": "Barcelona Retrô 2015 Neymar Jr 11",
-    "preco": 220,
+    "preco": 190,
     "categoria": "Internacional",
     "imagem": "imagens/ney2015.jpeg",
     "id": 39,
@@ -589,7 +589,8 @@
       "G": 1,
       "GG": 0,
       "XGG": 0
-    }
+    },
+    "precoOriginal": 220
   },
   {
     "nome": "Man United Retrô 2008 Ronaldo 7/ Patch Champions",
