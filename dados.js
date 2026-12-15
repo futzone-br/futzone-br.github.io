@@ -84,7 +84,7 @@ function fecharModalCheckout(){
     if (modal) modal.remove();
 }
 
-const NUMERO_WHATSAPP = "557398625840";
+const NUMERO_WHATSAPP = "5573981343580";
 
 // Valor cobrado pela personalização (nome + número).
 // Deixe null para aparecer "valor a combinar no WhatsApp".
