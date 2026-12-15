@@ -90,7 +90,7 @@ function filtrarProdutos(){
     mostrarProdutos(resultado);
 }
 
-fetch(`${API_URL}/api/produtos`)
+fetch(PRODUTOS_URL, { cache: "no-cache" })
     .then(res => res.json())
     .then(dados => {
         produtos = dados;

@@ -41,7 +41,7 @@ const listaLancamentos = document.getElementById("lancamentos");
 const listaMaisVendidos = document.getElementById("maisVendidos");
 
 if(listaLancamentos && listaMaisVendidos){
-    fetch(`${API_URL}/api/produtos`)
+    fetch(PRODUTOS_URL, { cache: "no-cache" })
         .then(res => res.json())
         .then(produtos => {
             registrarProdutos(produtos);
